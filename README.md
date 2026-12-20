@@ -20,6 +20,8 @@ Records get lost. Memories fade as time goes by. CAN-ACB can help.
 - Local data storage - your data is YOUR data
 - No internet access required; usable on an air gapped machine after installation
 
+Schedule 3 reports are generated from the holdings in the selected portfolio. If you hold the same security in two taxable brokerage accounts and want a combined cost-base calculation, record its transactions under the same holding in one portfolio. For example, enter a purchase from Broker A, a purchase from Broker B, and a later sale from either broker under that holding.
+
 ## Software prerequisites
 - python >= 3.5
 - tk/tcl >= 8.6.8
